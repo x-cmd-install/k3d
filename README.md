@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 7 | 0 | 2 | 0 |
-| last60d | 2026-10-07 | 0 | 1 | 28 | 0 | 4 | 2 |
-| 90d | 2026-09-07 | 0 | 2 | 31 | 1 | 6 | 2 |
-| last180d | 2026-06-09 | 0 | 2 | 41 | 2 | 7 | 4 |
-| 360d | 2025-12-11 | 1 | 15 | 54 | 5 | 15 | 17 |
-| last720d | 2024-12-16 | 6 | 35 | 70 | 22 | 42 | 97 |
+| 30d | 2026-11-08 | 0 | 0 | 7 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 0 | 1 | 28 | 0 | 4 | 2 |
+| 90d | 2026-09-09 | 0 | 2 | 31 | 1 | 6 | 2 |
+| last180d | 2026-06-11 | 0 | 2 | 41 | 2 | 6 | 2 |
+| 360d | 2025-12-13 | 1 | 15 | 54 | 5 | 15 | 17 |
+| last720d | 2024-12-18 | 6 | 33 | 70 | 22 | 41 | 97 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for k3d lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:59Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:51:52Z._
