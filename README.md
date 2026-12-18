@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,648 · **Forks**: 555 · **Open issues**: 853 · **Contributors**: 146
+- **Stars**: 6,652 · **Forks**: 555 · **Open issues**: 853 · **Contributors**: 146
 
 ## Totals (cumulative)
 
-- **Releases**: 154 · **Merged PRs**: 451 · **Open PRs**: 77 · **Closed issues**: 603 · **Open issues**: 250 · **Commits**: 1620
+- **Releases**: 154 · **Merged PRs**: 451 · **Open PRs**: 78 · **Closed issues**: 603 · **Open issues**: 250 · **Commits**: 1620
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 16 | 0 | 4 | 0 |
-| 90d | 2026-09-17 | 0 | 2 | 34 | 0 | 6 | 2 |
-| last180d | 2026-06-19 | 0 | 2 | 43 | 2 | 6 | 2 |
-| 360d | 2025-12-21 | 1 | 14 | 56 | 5 | 15 | 17 |
-| last720d | 2024-12-26 | 6 | 33 | 72 | 22 | 41 | 97 |
+| 30d | 2026-11-18 | 0 | 0 | 6 | 0 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 17 | 0 | 4 | 0 |
+| 90d | 2026-09-19 | 0 | 2 | 34 | 0 | 6 | 2 |
+| last180d | 2026-06-21 | 0 | 2 | 44 | 2 | 6 | 2 |
+| 360d | 2025-12-23 | 1 | 14 | 57 | 5 | 15 | 17 |
+| last720d | 2024-12-28 | 6 | 33 | 73 | 22 | 41 | 97 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for k3d lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:34:15Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:46:20Z._
