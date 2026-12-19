@@ -14,11 +14,11 @@ x install k3d
 
 ## Code insight
 
-Total: **853,501** lines of code across **3679** files in the top 5 languages.
+Total: **853,597** lines of code across **3680** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 795,727 | 201,221 | 109,179 | 3498 |
+| Go | 795,811 | 201,242 | 109,187 | 3499 |
 | Yaml | 27,397 | 119 | 727 | 42 |
 | AssemblyGAS | 18,072 | 1,185 | 4,307 | 88 |
 | Sh | 4,744 | 576 | 827 | 49 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.9.0` (2026-06-02)
-- **Last commit**: 2026-10-18
+- **Last commit**: 2026-12-18
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 6,652 · **Forks**: 555 · **Open issues**: 853 · **Contributors**: 146
+- **Stars**: 6,652 · **Forks**: 555 · **Open issues**: 853 · **Contributors**: 150
 
 ## Totals (cumulative)
 
-- **Releases**: 154 · **Merged PRs**: 451 · **Open PRs**: 78 · **Closed issues**: 603 · **Open issues**: 250 · **Commits**: 1620
+- **Releases**: 154 · **Merged PRs**: 456 · **Open PRs**: 73 · **Closed issues**: 605 · **Open issues**: 248 · **Commits**: 1625
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 6 | 0 | 1 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 17 | 0 | 4 | 0 |
-| 90d | 2026-09-19 | 0 | 2 | 34 | 0 | 6 | 2 |
-| last180d | 2026-06-21 | 0 | 2 | 44 | 2 | 6 | 2 |
-| 360d | 2025-12-23 | 1 | 14 | 57 | 5 | 15 | 17 |
-| last720d | 2024-12-28 | 6 | 33 | 73 | 22 | 41 | 97 |
+| 30d | 2026-11-19 | 0 | 3 | 3 | 0 | 1 | 4 |
+| last60d | 2026-10-20 | 0 | 5 | 12 | 0 | 4 | 5 |
+| 90d | 2026-09-20 | 0 | 7 | 29 | 0 | 6 | 7 |
+| last180d | 2026-06-22 | 0 | 7 | 39 | 2 | 6 | 7 |
+| 360d | 2025-12-24 | 1 | 19 | 52 | 5 | 15 | 22 |
+| last720d | 2024-12-29 | 6 | 38 | 68 | 24 | 39 | 102 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for k3d lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:46:20Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:35:35Z._
